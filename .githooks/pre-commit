@@ -1,0 +1,5 @@
+#!/bin/sh
+# Refuses a commit that contains a database, an .env file, a key or a password.
+# Checks the staged content, which can differ from the files on disk.
+# Enable once per clone: git config core.hooksPath .githooks
+exec node backend/scripts/check-secrets.js --staged

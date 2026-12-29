@@ -1,0 +1,37 @@
+# Dependencies and generated files
+node_modules/
+app/build/
+app/.dart_tool/
+app/.flutter-plugins*
+app/windows/flutter/ephemeral/
+dist/
+coverage/
+*.log
+
+# Settings, databases and backups: never commit these
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+*.bak
+*.dump
+
+# Keys and license data
+*.pem
+*.key
+*.p12
+*.pfx
+*private*key*
+*key*private*
+*.private.*
+license.txt
+license*.json
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
